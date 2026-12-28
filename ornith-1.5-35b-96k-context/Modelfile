@@ -1,0 +1,2 @@
+FROM ornith-1.5:35b
+PARAMETER num_ctx 98304
